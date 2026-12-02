@@ -1,7 +1,7 @@
 {
  "base": "https://sapl.campinas.sp.leg.br/api",
  "desde": "2025-01-01",
- "inicio": "2026-11-30T19:10:56",
+ "inicio": "2026-12-02T02:26:34",
  "tabelas": {
   "legislaturas": {
    "registros": 19,
@@ -254,7 +254,7 @@
    }
   },
   "sessoes": {
-   "registros": 2111,
+   "registros": 2114,
    "total_informado": null,
    "filtro": null,
    "campos": [
@@ -287,10 +287,10 @@
    }
   },
   "presencas": {
-   "registros": 4734,
+   "registros": 4764,
    "total_informado": null,
    "filtro": {
-    "sessao_plenaria": "262 valores"
+    "sessao_plenaria": "265 valores"
    },
    "campos": [
     "__str__",
@@ -310,10 +310,10 @@
    }
   },
   "presencas_ordemdia": {
-   "registros": 4706,
+   "registros": 4736,
    "total_informado": null,
    "filtro": {
-    "sessao_plenaria": "262 valores"
+    "sessao_plenaria": "265 valores"
    },
    "campos": [
     "__str__",
@@ -340,10 +340,10 @@
    "exemplo": null
   },
   "ordemdia": {
-   "registros": 1884,
+   "registros": 1904,
    "total_informado": null,
    "filtro": {
-    "sessao_plenaria": "262 valores"
+    "sessao_plenaria": "265 valores"
    },
    "campos": [
     "__str__",
@@ -385,10 +385,10 @@
    }
   },
   "expediente_materia": {
-   "registros": 2838,
+   "registros": 2864,
    "total_informado": null,
    "filtro": {
-    "sessao_plenaria": "262 valores"
+    "sessao_plenaria": "265 valores"
    },
    "campos": [
     "__str__",
@@ -430,8 +430,8 @@
    }
   },
   "registros_votacao": {
-   "registros": 4621,
-   "total_informado": 27693,
+   "registros": 4675,
+   "total_informado": 27747,
    "filtro": {
     "local": "ordem/expediente desde 2025-01-01"
    },
@@ -469,7 +469,7 @@
    }
   },
   "votos_nominais": {
-   "registros": 60755,
+   "registros": 61052,
    "total_informado": null,
    "filtro": {
     "parlamentar": "38 valores"
@@ -500,7 +500,7 @@
    }
   },
   "materias": {
-   "registros": 31464,
+   "registros": 31617,
    "total_informado": null,
    "filtro": {
     "ano": [
@@ -609,11 +609,11 @@
   "data_eleicao": "2024-10-06",
   "observacao": ""
  },
- "votos_nominais_recentes": 14253,
+ "votos_nominais_recentes": 14550,
  "autores_parlamentares": 37,
- "materias_de_vereadores": 30663,
- "fim": "2026-11-30T20:04:04",
- "requisicoes": 2306,
- "segundos_por_requisicao": 1.08,
+ "materias_de_vereadores": 30816,
+ "fim": "2026-12-02T03:27:11",
+ "requisicoes": 2320,
+ "segundos_por_requisicao": 1.27,
  "problemas": []
 }
