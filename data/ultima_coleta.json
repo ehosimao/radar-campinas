@@ -1,7 +1,7 @@
 {
  "base": "https://sapl.campinas.sp.leg.br/api",
  "desde": "2025-01-01",
- "inicio": "2026-12-02T02:26:34",
+ "inicio": "2026-12-03T07:17:40",
  "tabelas": {
   "legislaturas": {
    "registros": 19,
@@ -287,7 +287,7 @@
    }
   },
   "presencas": {
-   "registros": 4764,
+   "registros": 4854,
    "total_informado": null,
    "filtro": {
     "sessao_plenaria": "265 valores"
@@ -340,7 +340,7 @@
    "exemplo": null
   },
   "ordemdia": {
-   "registros": 1904,
+   "registros": 1910,
    "total_informado": null,
    "filtro": {
     "sessao_plenaria": "265 valores"
@@ -385,7 +385,7 @@
    }
   },
   "expediente_materia": {
-   "registros": 2864,
+   "registros": 2887,
    "total_informado": null,
    "filtro": {
     "sessao_plenaria": "265 valores"
@@ -500,7 +500,7 @@
    }
   },
   "materias": {
-   "registros": 31617,
+   "registros": 31702,
    "total_informado": null,
    "filtro": {
     "ano": [
@@ -611,9 +611,9 @@
  },
  "votos_nominais_recentes": 14550,
  "autores_parlamentares": 37,
- "materias_de_vereadores": 30816,
- "fim": "2026-12-02T03:27:11",
- "requisicoes": 2320,
- "segundos_por_requisicao": 1.27,
+ "materias_de_vereadores": 30893,
+ "fim": "2026-12-03T08:15:19",
+ "requisicoes": 2321,
+ "segundos_por_requisicao": 1.11,
  "problemas": []
 }
