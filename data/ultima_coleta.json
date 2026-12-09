@@ -1,7 +1,7 @@
 {
  "base": "https://sapl.campinas.sp.leg.br/api",
  "desde": "2025-01-01",
- "inicio": "2026-12-08T18:23:52",
+ "inicio": "2026-12-09T20:56:27",
  "tabelas": {
   "legislaturas": {
    "registros": 19,
@@ -254,7 +254,7 @@
    }
   },
   "sessoes": {
-   "registros": 2115,
+   "registros": 2116,
    "total_informado": null,
    "filtro": null,
    "campos": [
@@ -272,9 +272,9 @@
     "upload_pauta"
    ],
    "exemplo": {
-    "id": 2388,
-    "numero": 72,
-    "data_inicio": "2026-12-09",
+    "id": 2389,
+    "numero": 73,
+    "data_inicio": "2026-12-14",
     "hora_inicio": "18:00",
     "legislatura": "19ª (2025 - 2028) (Atual)",
     "legislatura_numero": 19,
@@ -290,7 +290,7 @@
    "registros": 4854,
    "total_informado": null,
    "filtro": {
-    "sessao_plenaria": "266 valores"
+    "sessao_plenaria": "267 valores"
    },
    "campos": [
     "__str__",
@@ -313,7 +313,7 @@
    "registros": 4817,
    "total_informado": null,
    "filtro": {
-    "sessao_plenaria": "266 valores"
+    "sessao_plenaria": "267 valores"
    },
    "campos": [
     "__str__",
@@ -340,10 +340,10 @@
    "exemplo": null
   },
   "ordemdia": {
-   "registros": 1948,
+   "registros": 1932,
    "total_informado": null,
    "filtro": {
-    "sessao_plenaria": "266 valores"
+    "sessao_plenaria": "267 valores"
    },
    "campos": [
     "__str__",
@@ -385,10 +385,10 @@
    }
   },
   "expediente_materia": {
-   "registros": 2887,
+   "registros": 2926,
    "total_informado": null,
    "filtro": {
-    "sessao_plenaria": "266 valores"
+    "sessao_plenaria": "267 valores"
    },
    "campos": [
     "__str__",
@@ -500,7 +500,7 @@
    }
   },
   "materias": {
-   "registros": 31764,
+   "registros": 31854,
    "total_informado": null,
    "filtro": {
     "ano": [
@@ -611,9 +611,9 @@
  },
  "votos_nominais_recentes": 14649,
  "autores_parlamentares": 37,
- "materias_de_vereadores": 30953,
- "fim": "2026-12-08T19:17:44",
- "requisicoes": 2327,
- "segundos_por_requisicao": 1.09,
+ "materias_de_vereadores": 31037,
+ "fim": "2026-12-09T21:53:43",
+ "requisicoes": 2332,
+ "segundos_por_requisicao": 1.17,
  "problemas": []
 }
