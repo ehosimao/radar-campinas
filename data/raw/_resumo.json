@@ -1,7 +1,7 @@
 {
  "base": "https://sapl.campinas.sp.leg.br/api",
  "desde": "2025-01-01",
- "inicio": "2026-12-13T21:33:49",
+ "inicio": "2026-12-16T02:19:19",
  "tabelas": {
   "legislaturas": {
    "registros": 19,
@@ -254,7 +254,7 @@
    }
   },
   "sessoes": {
-   "registros": 2119,
+   "registros": 2126,
    "total_informado": null,
    "filtro": null,
    "campos": [
@@ -272,25 +272,25 @@
     "upload_pauta"
    ],
    "exemplo": {
-    "id": 2389,
-    "numero": 73,
-    "data_inicio": "2026-12-14",
-    "hora_inicio": "18:00",
+    "id": 2399,
+    "numero": 24,
+    "data_inicio": "2026-12-15",
+    "hora_inicio": "13:25",
     "legislatura": "19ª (2025 - 2028) (Atual)",
     "legislatura_numero": 19,
     "sessao_legislativa": "44º (2025 - 2026) (Atual)",
-    "tipo": "Ordinária",
-    "tipo_id": 1,
+    "tipo": "Extraordinária",
+    "tipo_id": 2,
     "upload_ata": null,
     "upload_pauta": null,
-    "publicar_pauta": false
+    "publicar_pauta": true
    }
   },
   "presencas": {
-   "registros": 4981,
+   "registros": 5205,
    "total_informado": null,
    "filtro": {
-    "sessao_plenaria": "270 valores"
+    "sessao_plenaria": "277 valores"
    },
    "campos": [
     "__str__",
@@ -310,10 +310,10 @@
    }
   },
   "presencas_ordemdia": {
-   "registros": 4944,
+   "registros": 5167,
    "total_informado": null,
    "filtro": {
-    "sessao_plenaria": "270 valores"
+    "sessao_plenaria": "277 valores"
    },
    "campos": [
     "__str__",
@@ -340,10 +340,10 @@
    "exemplo": null
   },
   "ordemdia": {
-   "registros": 1961,
+   "registros": 2017,
    "total_informado": null,
    "filtro": {
-    "sessao_plenaria": "270 valores"
+    "sessao_plenaria": "277 valores"
    },
    "campos": [
     "__str__",
@@ -385,10 +385,10 @@
    }
   },
   "expediente_materia": {
-   "registros": 2931,
+   "registros": 2999,
    "total_informado": null,
    "filtro": {
-    "sessao_plenaria": "270 valores"
+    "sessao_plenaria": "277 valores"
    },
    "campos": [
     "__str__",
@@ -430,8 +430,8 @@
    }
   },
   "registros_votacao": {
-   "registros": 4773,
-   "total_informado": 27845,
+   "registros": 4897,
+   "total_informado": 27969,
    "filtro": {
     "local": "ordem/expediente desde 2025-01-01"
    },
@@ -469,7 +469,7 @@
    }
   },
   "votos_nominais": {
-   "registros": 61844,
+   "registros": 62801,
    "total_informado": null,
    "filtro": {
     "parlamentar": "38 valores"
@@ -500,7 +500,7 @@
    }
   },
   "materias": {
-   "registros": 31952,
+   "registros": 32115,
    "total_informado": null,
    "filtro": {
     "ano": [
@@ -609,11 +609,11 @@
   "data_eleicao": "2024-10-06",
   "observacao": ""
  },
- "votos_nominais_recentes": 15342,
+ "votos_nominais_recentes": 16299,
  "autores_parlamentares": 37,
- "materias_de_vereadores": 31129,
- "fim": "2026-12-13T22:26:05",
- "requisicoes": 2349,
- "segundos_por_requisicao": 1.03,
+ "materias_de_vereadores": 31262,
+ "fim": "2026-12-16T03:14:28",
+ "requisicoes": 2389,
+ "segundos_por_requisicao": 1.08,
  "problemas": []
 }
