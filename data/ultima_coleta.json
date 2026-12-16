@@ -1,7 +1,7 @@
 {
  "base": "https://sapl.campinas.sp.leg.br/api",
  "desde": "2025-01-01",
- "inicio": "2026-12-16T02:19:19",
+ "inicio": "2026-12-16T17:13:27",
  "tabelas": {
   "legislaturas": {
    "registros": 19,
@@ -500,7 +500,7 @@
    }
   },
   "materias": {
-   "registros": 32115,
+   "registros": 32129,
    "total_informado": null,
    "filtro": {
     "ano": [
@@ -611,9 +611,9 @@
  },
  "votos_nominais_recentes": 16299,
  "autores_parlamentares": 37,
- "materias_de_vereadores": 31262,
- "fim": "2026-12-16T03:14:28",
+ "materias_de_vereadores": 31275,
+ "fim": "2026-12-16T18:19:45",
  "requisicoes": 2389,
- "segundos_por_requisicao": 1.08,
+ "segundos_por_requisicao": 1.36,
  "problemas": []
 }
